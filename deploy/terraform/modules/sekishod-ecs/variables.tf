@@ -72,9 +72,9 @@ variable "postgres_port" {
 }
 
 variable "ssh_port" {
-  description = "The port on the node's mesh address for SSH sessions; null for none."
+  description = "The port on the node's mesh address for SSH sessions; null for none. Not 22: where the tenant allows Runetale SSH, the runetaled beside sekishod answers 22 itself."
   type        = number
-  default     = 22
+  default     = 2222
 }
 
 variable "hostname" {
