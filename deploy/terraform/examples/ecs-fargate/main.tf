@@ -33,7 +33,7 @@ resource "aws_secretsmanager_secret" "identity" {
 module "sekishod" {
   source = "../../modules/sekishod-ecs"
   # From elsewhere:
-  # source = "github.com/runetale/sekisho-releases//deploy/terraform/modules/sekishod-ecs?ref=v0.2.0"
+  # source = "github.com/runetale/sekisho-releases//deploy/terraform/modules/sekishod-ecs?ref=v0.2.2"
 
   name                   = "sekishod"
   vpc_id                 = var.vpc_id

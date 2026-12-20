@@ -10,7 +10,7 @@ variable "name" {
 variable "image" {
   description = "The sekisho image. Pin a version: the admins' sekisho and the nodes keep to the same store format."
   type        = string
-  default     = "ghcr.io/runetale/sekisho:0.2.0"
+  default     = "ghcr.io/runetale/sekisho:0.2.2"
 }
 
 variable "cluster_arn" {

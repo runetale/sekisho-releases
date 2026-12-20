@@ -18,10 +18,14 @@ mesh, as `psql "host=sekishod user=app-db"`.
 - A compose key for the node, from the dashboard. With `persistent_state`
   (the default) it is used once; without, every task registers anew, and
   the key has to be reusable.
-- The node's age key:
+- The node's age key. `sekishod` comes with `sekisho` (`brew install
+  runetale/tap/sekisho`), or run it from the image:
 
   ```sh
   sekishod keygen --identity node.key   # prints its recipient, age1...
+  # or
+  docker run --rm -v "$PWD:/out" --user "$(id -u):$(id -g)" --entrypoint sekishod \
+    ghcr.io/runetale/sekisho:<version> keygen --identity /out/node.key
   ```
 
 ## Apply
