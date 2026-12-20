@@ -50,7 +50,7 @@ On first start the node prints its recipient (`age1...`); an admin adds it once 
 | `SEKISHO_ANCHOR` | the store's anchor, from the admins |
 | `RUNETALE_COMPOSE_KEY` or `_FILE` | the compose key that puts the node on the mesh; needed until it is registered |
 | `SEKISHO_IDENTITY` or `_FILE` | the node's age key; without it, one is made in the state on first start |
-| `SEKISHO_POSTGRES_PORT`, `SEKISHO_SSH_PORT` | the node's ports on the mesh (5432, 22; `off` for none) |
+| `SEKISHO_POSTGRES_PORT`, `SEKISHO_SSH_PORT` | the node's ports on the mesh (5432, 2222; `off` for none). SSH is not on 22 because, where the tenant allows Runetale SSH, runetaled answers 22 itself: `ssh -p 2222 <target>@<node>` |
 | `RUNETALE_HOSTNAME` | the node's name on the mesh (`sekishod`) |
 
 Keep `/var/lib/sekisho` on a volume: it holds the node's registration and the store's head.
